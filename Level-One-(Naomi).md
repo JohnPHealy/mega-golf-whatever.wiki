@@ -1,3 +1,5 @@
+## Creation
+
 ![Concept](https://github.com/Lunarnorthstar/TextGames/blob/main/image1.png?raw=true)
 
 This level started as a quick sketch and idea
@@ -6,6 +8,11 @@ This level started as a quick sketch and idea
 
 It was then blocked out roughly with simple shapes. The idea was altered to be easier so the level could be placed mid-game.
 
-???
+![LevelPolish](https://github.com/Lunarnorthstar/TextGames/blob/main/PolishedLVL1.png?raw=true)
 
-Then it was animated and finalized before being tested.
+Then it was tweaked, animated and finalized before being tested.
+
+
+## Information
+
+The level consists of two types of hazards; the first is the lava obstacles which send you back to the start when touched. The second is the moving platform the ball must ride to reach the top.
