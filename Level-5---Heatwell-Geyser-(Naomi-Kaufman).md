@@ -1,11 +1,19 @@
-## Information
+# Heatwell Geyser
 
 Par 5
+
 Difficulty: Hard
 
-### Description
+Creator: Naomi Kaufman
+
+## Description
 
 The level consists of two types of hazards; the first is the lava obstacles which send you back to the start when touched. The second is the moving platform the ball must ride to reach the top.
+
+## Information
+
+
+
 
 ## Creation
 
