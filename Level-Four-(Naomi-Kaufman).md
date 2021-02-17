@@ -1,3 +1,8 @@
+???
+Finally, the level was finalized and tweaked to make the levels more cohesive as a world
+
+https://github.com/Lunarnorthstar/TextGames/blob/main/GeyserFinal.png?raw=true
+
 ## Creation 
 
 ![Level Sketch](https://github.com/Lunarnorthstar/TextGames/blob/main/image2.jpg?raw=true)
@@ -12,9 +17,3 @@ After a team consolation it was edited to better fit the theme, then blocked out
 
 Next the level was polished and animated 
 
-???
-Finally, the level was finalized and tweaked to make the levels more cohesive as a world
-
-## Information
-
-The level consists of both stationary and moving lava hazards, as well as stationary walls. The lava is Asynchronous, making it harder for the player to time their rolls. The level also lacks walls in order to increase the difficulty.
