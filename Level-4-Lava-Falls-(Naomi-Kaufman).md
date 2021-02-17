@@ -19,7 +19,7 @@ This level pushes the lava obstacle to its limit. it cuts off large portions of 
 
 ![Level Sketch](https://github.com/Lunarnorthstar/TextGames/blob/main/image2.jpg?raw=true)
 
-The level began as a rough sketch. It was meant as a mid-world level. My original idea was to use sand traps as another obstacle, however this was changed later on. 
+The level began as a rough sketch. It was meant as a mid-world level. My original idea was to use sand traps as an obstacle, however this was changed later on. 
 
 
 ![Level Blockout](https://github.com/Lunarnorthstar/TextGames/blob/main/BallGameLVL2.png?raw=true)
