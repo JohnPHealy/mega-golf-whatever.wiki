@@ -19,14 +19,16 @@ This level pushes the lava obstacle to its limit. it cuts off large portions of 
 
 ![Level Sketch](https://github.com/Lunarnorthstar/TextGames/blob/main/image2.jpg?raw=true)
 
-The level began as a rough sketch
+The level began as a rough sketch. It was meant as a mid-world level. My original idea was to use sand traps as another obstacle, however this was changed later on. 
+
 
 ![Level Blockout](https://github.com/Lunarnorthstar/TextGames/blob/main/BallGameLVL2.png?raw=true)
 
-After a team consultation it was edited to better fit the theme, then blocked out with rough shapes
+After a team consultation it was decided that the sand traps were not conductive to the timing focus of the level, nor thematically appropriate. They were removed and changed to lava in order to better fit the theme. Once decided, the level was blocked out with rough shapes.
+
 
 ![Edits](https://github.com/Lunarnorthstar/TextGames/blob/main/FallsLevelCompleteNoPolish.png?raw=true)
-Next the level was polished and animated 
+Next the level was polished and animated. The lava was smoothed and the size and shapes were tweaked to look and feel better. More rocks were added to make the level more interesting from both a visual and gameplay standpoint. 
 
 ![Finalizations](https://github.com/Lunarnorthstar/TextGames/blob/main/LavaFallsFinal.png?raw=true)
-Finally, the level was finalized and tweaked to make the levels more cohesive as a world
+Lastly, the level was finalized and the timing of the lava was tweaked to be a little more strategically difficult and interesting. The level was also given lighting and effects to better match the rest of the world. Text and particle effects were also added.
