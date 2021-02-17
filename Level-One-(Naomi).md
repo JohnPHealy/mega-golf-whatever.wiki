@@ -1,3 +1,12 @@
+## Information
+
+Par 5
+Difficulty: Hard
+
+### Description
+
+The level consists of two types of hazards; the first is the lava obstacles which send you back to the start when touched. The second is the moving platform the ball must ride to reach the top.
+
 ## Creation
 
 ![Concept](https://github.com/Lunarnorthstar/TextGames/blob/main/image1.png?raw=true)
@@ -15,6 +24,3 @@ Then it was tweaked and animated before being tested.
 ???
 After testing it was edited to feel more connected to the other levels in the world and finalized
 
-## Information
-
-The level consists of two types of hazards; the first is the lava obstacles which send you back to the start when touched. The second is the moving platform the ball must ride to reach the top.
