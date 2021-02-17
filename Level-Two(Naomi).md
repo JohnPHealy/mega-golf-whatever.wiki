@@ -10,7 +10,10 @@ After a team consolation it was edited to better fit the theme, then blocked out
 
 ???
 
-And lastly the level was polished and animated 
+Next the level was polished and animated 
+
+???
+Finally, the level was finalized and tweaked to make the levels more cohesive as a world
 
 ## Information
 
