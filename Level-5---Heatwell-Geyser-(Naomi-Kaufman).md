@@ -37,10 +37,10 @@ It was then blocked out roughly with simple shapes. At this point the placement 
 Then the level was smoothed and the lava was tweaked to be more of a challenge. Once gameplay tweaks were made, the level was animated before being tested by others.
 
 
-???
+![Major Edits](https://github.com/Lunarnorthstar/TextGames/blob/main/FallsLevelCompleteWPolish.png?raw=true)
 After testing it was edited based on the feedback received. The geyser was slowed to allow more time for strategic thinking, the width and shape of the ground was edited slightly, and the height the geyser reached was increased in order to minimise the effects of glitches. Visual polish was also added in the form of smoothing tweaks, lighting, and added textures.
 
 
-???
+![Finalizations](https://github.com/Lunarnorthstar/TextGames/blob/main/GeyserFinal.png?raw=true)
 Finally, the level was considered next to the other existing levels in the world. It was decided that the levels needed to be more cohesive to fit in with the other levels in the world. Text was added, lighting was toned down, and all gameplay was tested a final time before being finalized.
 
