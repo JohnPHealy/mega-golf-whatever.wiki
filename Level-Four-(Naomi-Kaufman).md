@@ -1,5 +1,17 @@
-???
-Finally, the level was finalized and tweaked to make the levels more cohesive as a world
+# Lava Falls
+
+Par 3
+
+Difficulty: Medium
+
+Creator: Naomi Kaufman
+
+
+## Description
+
+The level consists of two types of hazards; the first is the lava obstacles which send you back to the start when touched. The second is the moving elevator the ball must ride to reach the top. 
+
+
 
 https://github.com/Lunarnorthstar/TextGames/blob/main/GeyserFinal.png?raw=true
 
@@ -17,3 +29,5 @@ After a team consolation it was edited to better fit the theme, then blocked out
 
 Next the level was polished and animated 
 
+???
+Finally, the level was finalized and tweaked to make the levels more cohesive as a world
