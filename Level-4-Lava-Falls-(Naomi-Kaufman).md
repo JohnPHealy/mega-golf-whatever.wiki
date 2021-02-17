@@ -13,7 +13,7 @@ The level uses the previous introduction of the lava obstacle, but also adds in 
 
 ## Information
 
-This level pushes the lava obstacle to its limit. it cuts off large portions of the ground and adds multiple timing elements. When creating this level I wanted to emphasize timing as an obstacle in addition to the lava. I made sure that the lava moved at different times and at varying speeds. 
+This level pushes the lava obstacle to its limit. It cuts off large portions of the ground and adds multiple timing elements. When creating this level I wanted to emphasize timing as an obstacle in addition to the lava. I made sure that the lava moved at different times and at varying speeds. 
 
 ## Creation 
 
