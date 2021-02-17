@@ -16,7 +16,7 @@ The level consists of two types of hazards; the first is the lava obstacles whic
 
 The level was created with difficulty in mind. When concepting the level I knew I wanted some sort of obstacle that would increase the difficulty without being an instant loss. This is where the idea for the geyser (elevator) was born. The geyser is the centre for the strategies you can take in this level. You can take your time reaching it and position yourself in the optimal spot, or you can take a chance and try to get on it in a single swing. If you are feeling brave you can even attempt to get to the top without riding the geyser at all!
 
-That said, the geyser is not without issues. because of the mechanics of the game it can be difficult to get off the geyser. invisible platforms were placed in order to minimize this issue, but it could not be rectified entirely without compromising the need for strategy and still.
+That said, the geyser is not without issues. Because of the mechanics of the game it can be difficult to get off the geyser. Invisible platforms were placed in order to minimize this issue, but it could not be rectified entirely without compromising the need for strategy and skill.
 
 
 ## Creation
