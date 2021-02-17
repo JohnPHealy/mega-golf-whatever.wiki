@@ -10,8 +10,10 @@ It was then blocked out roughly with simple shapes. The idea was altered to be e
 
 ![LevelPolish](https://github.com/Lunarnorthstar/TextGames/blob/main/PolishedLVL1.png?raw=true)
 
-Then it was tweaked, animated and finalized before being tested.
+Then it was tweaked and animated before being tested.
 
+???
+After testing it was edited to feel more connected to the other levels in the world and finalized
 
 ## Information
 
