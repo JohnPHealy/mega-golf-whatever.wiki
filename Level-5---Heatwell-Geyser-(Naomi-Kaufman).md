@@ -38,7 +38,7 @@ Then the level was smoothed and the lava was tweaked to be more of a challenge. 
 
 
 ![Major Edits](https://github.com/Lunarnorthstar/TextGames/blob/main/FallsLevelCompleteWPolish.png?raw=true)
-After testing it was edited based on the feedback received. The geyser was slowed to allow more time for strategic thinking, the width and shape of the ground was edited slightly, and the height the geyser reached was increased in order to minimise the effects of glitches. Visual polish was also added in the form of smoothing tweaks, lighting, and added textures.
+After testing it was edited based on the feedback received. The geyser was slowed to allow more time for strategic thinking, the width and shape of the ground was edited slightly, and the height the geyser reached was increased in order to minimise the effects of glitches. Visual polish was also added in the form of smoothing tweaks, lighting, particle effects and added textures.
 
 
 ![Finalizations](https://github.com/Lunarnorthstar/TextGames/blob/main/GeyserFinal.png?raw=true)
