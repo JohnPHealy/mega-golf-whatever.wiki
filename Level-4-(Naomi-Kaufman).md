@@ -9,11 +9,11 @@ Creator: Naomi Kaufman
 
 ## Description
 
-The level consists of two types of hazards; the first is the lava obstacles which send you back to the start when touched. The second is the moving elevator the ball must ride to reach the top. 
+The level uses the previous introduction of the lava obstacle, but also adds in the need for strategy and timing.  
 
+## Information
 
-
-https://github.com/Lunarnorthstar/TextGames/blob/main/GeyserFinal.png?raw=true
+This level pushes the lava obstacle to its limit. it cuts off large portions of the ground and adds multiple timing elements. 
 
 ## Creation 
 
