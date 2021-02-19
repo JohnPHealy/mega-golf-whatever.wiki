@@ -1,0 +1,1 @@
+My second level is designed to be a little more interesting and provide a bit more of a challenge to the player while also having more interesting terrain. It is a boxed area with a ramp and an elevator as well three walls obstructing the target. 
